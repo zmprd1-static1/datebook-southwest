@@ -1,0 +1,20 @@
+{
+  "region": "southwest",
+  "regionName": "Southwest",
+  "states": [
+    "TX",
+    "NM",
+    "OK",
+    "AZ"
+  ],
+  "totalPlaces": 1249,
+  "totalImages": 1249,
+  "categories": {
+    "restaurants": 394,
+    "cafes": 179,
+    "bars": 183,
+    "activities": 279,
+    "outdoors": 214
+  },
+  "version": "1.0.0"
+}
